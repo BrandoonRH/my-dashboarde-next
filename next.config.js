@@ -21,6 +21,10 @@ const nextConfig = {
       {
         protocol: "https",              // 🌐 Protocolo permitido
         hostname: "images.unsplash.com" // 🖼️ Dominio permitido para cargar imágenes
+      },
+      {
+        protocol: "https",
+        hostname: "raw.githubusercontent.com"
       }
     ]
   }

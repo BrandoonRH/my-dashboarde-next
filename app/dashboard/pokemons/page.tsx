@@ -1,10 +1,11 @@
 import PokemonGrid from "@/app/src/components/PokemonGrid";
+import { PokemonsReponse } from "@/app/src/interface/pokemons-response";
 import { SimplePokemon } from "@/app/src/interface/simple-pokemon";
 import { responseFake } from "@/data/Response.data";
 
-async function getPokemons(limit: number, offset: number): Promise<SimplePokemon[]> {
-    //const data: PokemonsReponse = await fetch(`https://pokeapi.co/api/v2/pokemon`).then(res => res.json())
-    const pokemons = responseFake.results.map((pokemon) => ({
+async function getPokemons(limit= 50, offset = 0): Promise<SimplePokemon[]> {
+    const data: PokemonsReponse = await fetch(`https://pokeapi.co/api/v2/pokemon?limit=${limit}&offset=${offset}`).then(res => res.json())
+    const pokemons = data.results.map((pokemon) => ({
         id: pokemon.url.split('/').at(-2)!,
         name: pokemon.name,
         url: pokemon.url
@@ -15,11 +16,11 @@ async function getPokemons(limit: number, offset: number): Promise<SimplePokemon
 }
 export default async function PokemonsPage() {
 
-    const data = await getPokemons(20, 0);
+    const data = await getPokemons();
 
     return (
         <div className="flex flex-col">
-            <span>Listado de Pokemons <span>staticos</span></span>
+            <p className="text-2xl text-center my-10 font-bold">Listado de Pokemons <span>staticos</span></p>
             <PokemonGrid pokemons={data} />
 
         </div>

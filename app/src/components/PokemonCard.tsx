@@ -37,6 +37,9 @@ export default function PokemonCard({ pokemon }: Props) {
             <Link href={`/dashboard/pokemons/pokemon/${pokemon.id}`} className="mt-4 inline-block px-4 py-2 bg-indigo-600 text-white rounded-full hover:bg-indigo-700 transition-colors text-sm font-medium">
                 Ver detalles
             </Link>
+            <Link href={`/dashboard/pokemons/${pokemon.name}`} className="mt-4 inline-block px-4 py-2 bg-indigo-600 text-white rounded-full hover:bg-indigo-700 transition-colors text-sm font-medium">
+                Ver detalles Name
+            </Link>
         </article>
     )
 }
