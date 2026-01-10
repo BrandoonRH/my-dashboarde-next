@@ -1,5 +1,6 @@
 "use client"
 
+import CartCounterRedux from "@/app/shopping-cart/components/CartCounterRedux"
 import CartCounter from "../../shopping-cart/components/CartCounter"
 
 
@@ -180,6 +181,8 @@ export default function ClientInteractiveCounter() {
 
             {/* 🛒 Pasamos un valor inicial como prop */}
             <CartCounter value={300} />
+            <div className="my-10"></div>
+            <CartCounterRedux value={300} />
           </div>
         </div>
 

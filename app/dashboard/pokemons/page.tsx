@@ -20,7 +20,7 @@ export default async function PokemonsPage() {
 
     return (
         <div className="flex flex-col">
-            <p className="text-2xl text-center my-10 font-bold">Listado de Pokemons <span>staticos</span></p>
+            <p className="text-2xl text-center my-10 font-bold">Listado de Pokemons Favoritos <span className="text-blue-500">estáticos</span></p>
             <PokemonGrid pokemons={data} />
 
         </div>
