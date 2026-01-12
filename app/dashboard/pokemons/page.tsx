@@ -4,8 +4,8 @@ import { SimplePokemon } from "@/app/src/interface/simple-pokemon";
 import { responseFake } from "@/data/Response.data";
 
 async function getPokemons(limit= 50, offset = 0): Promise<SimplePokemon[]> {
-    const data: PokemonsReponse = await fetch(`https://pokeapi.co/api/v2/pokemon?limit=${limit}&offset=${offset}`).then(res => res.json())
-    const pokemons = data.results.map((pokemon) => ({
+    //const data: PokemonsReponse = await fetch(`https://pokeapi.co/api/v2/pokemon?limit=${limit}&offset=${offset}`).then(res => res.json())
+    const pokemons = responseFake.results.map((pokemon) => ({
         id: pokemon.url.split('/').at(-2)!,
         name: pokemon.name,
         url: pokemon.url

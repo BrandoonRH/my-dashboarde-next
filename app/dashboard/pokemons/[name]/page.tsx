@@ -1,6 +1,7 @@
 import PokemonDetail from "@/app/src/components/PokemonDetail";
 import { Pokemon } from "@/app/src/interface/pokemon";
 import { PokemonsReponse } from "@/app/src/interface/pokemons-response";
+import { PokemonDataResponse } from "@/data/ResponsePokemon.data";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -9,13 +10,13 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  const data: PokemonsReponse = await fetch(
+  /* const data: PokemonsReponse = await fetch(
     `https://pokeapi.co/api/v2/pokemon?limit=${50}&offset=${0}`
-  ).then((res) => res.json());
-  const pokemons = data.results.map((pokemon) => ({
+  ).then((res) => res.json()); */
+  /* const pokemons = data.results.map((pokemon) => ({
     name: pokemon.name,
-  }));
-  return pokemons;
+  })); */
+  return PokemonDataResponse;
 }
 
 const getPokemonDataByName = async (name: string): Promise<Pokemon> => {

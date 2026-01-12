@@ -1,16 +1,29 @@
 "use client";
 
+import { CounterResponse } from "@/app/src/interface/CounterResponse";
 import { useAppDispatch, useAppSelector } from "@/app/src/store";
 import { decrement, increment, initCounterState } from "@/app/src/store/counter/couterSlice";
 import { useEffect, useState } from "react";
+
+
+const getApiCounter = async (): Promise<CounterResponse> => {
+  const res = await fetch('/api/counter').then(res => res.json());
+  return res;
+}
 
 export default function CartCounterRedux({ value }: { value?: number }) {
   const count = useAppSelector((state) => state.counter.count);
   const dispath = useAppDispatch();
 
-  useEffect(() => {
+  /* useEffect(() => {
     dispath(initCounterState(value ?? 0));
-  }, []);
+  }, []); */
+
+  useEffect(() => {
+    getApiCounter().then(({ count }) => {
+      dispath(initCounterState(count));
+    })
+  }, [dispath])
 
   return (
     <div className="space-y-8">

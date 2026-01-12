@@ -4,8 +4,9 @@ import CartCounterRedux from "@/app/shopping-cart/components/CartCounterRedux"
 import CartCounter from "../../shopping-cart/components/CartCounter"
 
 
-
 export default function ClientInteractiveCounter() {
+
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
       <div className="container mx-auto px-4 py-16">
@@ -143,7 +144,7 @@ export default function ClientInteractiveCounter() {
                     clipRule="evenodd"
                   />
                 </svg>
-                 <span className="text-slate-400 text-sm">Requiere la directiva &quot;use client&quot;</span>
+                <span className="text-slate-400 text-sm">Requiere la directiva &quot;use client&quot;</span>
               </div>
               <div className="flex items-start gap-2">
                 <svg className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">

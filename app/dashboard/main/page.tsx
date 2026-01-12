@@ -1,4 +1,5 @@
 import { SimpleWidget } from "@/app/src/components/SimpleWidget";
+import WidgetsGrid from "@/app/src/components/WidgetsGrid";
 
 
 export default function MainPage() {
@@ -6,18 +7,7 @@ export default function MainPage() {
     <div className="text-black p-3">
       <h1 className="mt-2 text-3xl ">Dashboard</h1>
 
-      <div className="flex flex-wrap p-2 items-center justify-center">
-        <SimpleWidget />
-        <SimpleWidget />
-
-        <SimpleWidget />
-        <SimpleWidget />
-        <SimpleWidget />
-        <SimpleWidget />
-        <SimpleWidget />
-        <SimpleWidget />
-
-      </div>
+     <WidgetsGrid />
     </div>
   )
 }
