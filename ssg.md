@@ -4,7 +4,7 @@
 
 **Static Site Generation (SSG)** es una técnica de renderizado donde Next.js genera páginas HTML completas en **tiempo de build** (`npm run build`), no en tiempo de request.
 
-### Características principales:
+### Características principales
 
 - ✅ **Pre-renderizado en build time**: Las páginas se generan una vez durante el build
 - ✅ **HTML estático**: Archivos HTML listos para servir instantáneamente
@@ -80,7 +80,7 @@ Route (app)                          Size     First Load JS
 └ ƒ /dashboard                      1.2 kB         82.1 kB
 ```
 
-### Leyenda:
+### Leyenda
 
 | Símbolo | Significado | Descripción                                  |
 | ------- | ----------- | -------------------------------------------- |
@@ -114,7 +114,7 @@ async function getData(id: string) {
 }
 ```
 
-### Cómo funciona ISR:
+### Cómo funciona ISR
 
 1. **Primera visita**: Sirve el HTML estático generado en build
 2. **Después de revalidate tiempo**:
@@ -122,7 +122,7 @@ async function getData(id: string) {
    - En segundo plano, regenera con datos frescos
 3. **Segunda visita**: Sirve la versión actualizada
 
-### Tiempos comunes de revalidación:
+### Tiempos comunes de revalidación
 
 ```typescript
 // 1 minuto
@@ -150,7 +150,7 @@ next: {
 
 ## 🎯 Casos de Uso
 
-### ✅ Perfecto para SSG:
+### ✅ Perfecto para SSG
 
 - **Blogs y documentación**: Contenido que cambia ocasionalmente
 - **E-commerce**: Páginas de productos (con ISR)
@@ -158,7 +158,7 @@ next: {
 - **Portfolios**: Sitios personales y profesionales
 - **APIs públicas**: Como tu ejemplo de Pokémon
 
-### ❌ NO recomendado para:
+### ❌ NO recomendado para
 
 - **Dashboards personalizados**: Datos específicos por usuario
 - **Contenido en tiempo real**: Chat, livestreaming

@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ⚡ Pokémon Static App - Next.js 13
 
-## Getting Started
+Este es el **segundo proyecto** realizado para el curso de **Next.js: El framework de React para producción** del profesor **Fernando Herrera**.
 
-First, run the development server:
+El objetivo principal de este proyecto fue explorar las capacidades de **Next.js 13 (App Router)**, enfocándonos en la arquitectura híbrida entre Server y Client Components, así como la integración de un gestor de estado global.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Despliegue (Demo)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[Ver Demo en Vercel](https://tu-url-aqui.vercel.app)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📋 Temas Reforzados
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Durante el desarrollo de esta aplicación se reforzaron conceptos clave del framework:
 
-## Learn More
+- **Next.js 13 App Directory:** Estructura de carpetas y enrutamiento moderno.
+- **Renderizado Híbrido:**
+  - **Server Components:** Utilizados para la obtención de datos (Data Fetching) desde la API de Pokémon, optimizando el SEO y la carga inicial.
+  - **Client Components:** Implementados para la interactividad del usuario (clicks, manejo de estado local y global).
+- **Redux Toolkit:** Configuración e implementación para el manejo del estado global (Lista de Favoritos) persistente.
+- **LocalStorage Middleware:** Creación de un middleware personalizado para sincronizar el estado de Redux con el almacenamiento local del navegador.
+- **Generación Estática (SSG):** Generación de páginas estáticas para los 151 pokémons originales para una velocidad extrema.
+- **Imágenes Optimizadas:** Uso del componente `<Image />` de Next.js.
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tecnologías Usadas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework:** [Next.js 13](https://nextjs.org/)
+- **Librería UI:** React
+- **Lenguaje:** TypeScript
+- **Estado Global:** [Redux Toolkit](https://redux-toolkit.js.org/) & React-Redux
+- **Estilos:** Tailwind CSS
+- **API:** [PokéAPI](https://pokeapi.co/)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## ⚙️ Instalación y Uso
 
-## Deploy on Vercel
+Sigue estos pasos para correr el proyecto localmente:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Clonar el repositorio:**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+   ```bash
+   git clone [https://github.com/tu-usuario/nombre-repo.git](https://github.com/tu-usuario/nombre-repo.git)

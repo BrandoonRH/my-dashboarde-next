@@ -1,6 +1,4 @@
-import React from 'react'
 import { SimplePokemon } from '../interface/simple-pokemon'
-import Image from 'next/image'
 import PokemonCard from './PokemonCard'
 interface Props {
     pokemons: SimplePokemon[]

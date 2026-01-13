@@ -16,6 +16,7 @@ export async function generateStaticParams() {
   /* const pokemons = data.results.map((pokemon) => ({
     name: pokemon.name,
   })); */
+  
   return PokemonDataResponse;
 }
 
